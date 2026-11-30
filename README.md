@@ -8,15 +8,6 @@
 
 </div>
 
-### Stack
-
-| Área | Tecnologías |
-| --- | --- |
-| **Frontend** | React · Next.js · TypeScript · Tailwind CSS |
-| **Backend** | Node.js · Python · Java · Spring Boot |
-| **Datos** | PostgreSQL · MySQL · MinIO |
-| **Mobile y DevOps** | Android · Git · Linux |
-
 ### Proyectos
 
 <table>
