@@ -47,10 +47,6 @@
 
 **También:** [DermaClínica](https://github.com/C-RB/dermaclinica-web), rediseño web de una clínica dermatológica de Temuco · Next.js y Tailwind CSS
 
-### Actividad
-
-<img src="https://raw.githubusercontent.com/C-RB/C-RB/output/snake.svg" alt="Gráfico de contribuciones de Camilo" width="100%" />
-
 <div align="center">
 
 Más proyectos en **[camilo-rojas.dev](https://camilo-rojas.dev)** · Abierto a oportunidades freelance y tiempo completo
