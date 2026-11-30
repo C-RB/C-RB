@@ -1,55 +1,66 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Camilo Rojas — full-stack developer" width="100%" />
+<img src="assets/banner.svg" alt="Camilo Rojas Baeza — Software Developer, Full Stack y Arquitectura" width="100%" />
 
-Estudiante de Ingeniería en Informática (UFRO) · 📍 Temuco, Chile 🇨🇱
+Ingeniería Informática (5.º año) en la Universidad de La Frontera · Temuco, Chile<br />
+Llevo productos desde el requerimiento hasta producción.
 
-<a href="https://camilo-rojas.dev"><img src="https://img.shields.io/badge/Portafolio-camilo--rojas.dev-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://lexpa.app"><img src="https://img.shields.io/badge/Lexpa-lexpa.app-4F46E5?style=for-the-badge" /></a>
-
-</div>
-
----
-
-### 🚀 Sobre mí
-
-- 🧩 **Software a medida:** apps móviles, web y sistemas que se adaptan a cómo trabaja cada cliente
-- 🏥 **Proyectos reales con clientes**, como [DermaClínica](https://github.com/C-RB/dermaclinica-web)
-- 📱 **Productos propios en producción:** [Lexpa](https://lexpa.app) y YouType
-- 🧠 **IA aplicada y visión computacional**, donde exploro tecnologías nuevas, como la detección de postura con MediaPipe en Vida-Activa
-
-### 🛠️ Stack
-
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_VPS-FCC624?style=flat-square&logo=linux&logoColor=black)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+<a href="https://camilo-rojas.dev"><img src="https://img.shields.io/badge/Portafolio-ffffff?style=for-the-badge" alt="Portafolio" /></a>
+<a href="https://www.linkedin.com/in/camilo-rojas-baeza-0810ba374/"><img src="https://img.shields.io/badge/LinkedIn-1c1c1e?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://camilo-rojas.dev/CV_Camilo_Rojas_Baeza.pdf"><img src="https://img.shields.io/badge/CV-1c1c1e?style=for-the-badge" alt="Descargar CV" /></a>
 
 </div>
 
-### 📌 Proyectos destacados
+### Stack
 
-| Proyecto | Qué es |
+| Área | Tecnologías |
 | --- | --- |
-| 🔤 **[Lexpa](https://lexpa.app)** | App para aprender vocabulario y leer en inglés, alemán y español · React Native, NestJS, PostgreSQL |
-| 🏃 **Vida-Activa** | Coaching fitness en casa para adultos mayores con detección de postura (MediaPipe) |
-| 🏥 **dermaclinica-web** | Sitio web para una clínica dermatológica (cliente real) |
-| 🥗 **SobraCero** | Plataforma para reducir el desperdicio de comida vía donaciones |
+| **Frontend** | React · Next.js · TypeScript · Tailwind CSS |
+| **Backend** | Node.js · Python · Java · Spring Boot |
+| **Datos** | PostgreSQL · MySQL · MinIO |
+| **Mobile y DevOps** | Android · Git · Linux |
 
-### 🎯 Ahora mismo
+### Proyectos
 
-- 🔨 Construyendo **[Lexpa](https://lexpa.app)**, mi app para aprender idiomas
-- 🧪 Explorando visión computacional con MediaPipe
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://camilo-rojas.dev/#projects"><img src="assets/projects/eunacomia.png" alt="EunacomIA" width="100%" /></a>
+<h4>EunacomIA</h4>
+<p>Preparación del EUNACOM con simulacros, flashcards y tutor de IA.</p>
+<p><sub>React · Node.js · TypeScript · Prisma</sub></p>
+<p><a href="https://camilo-rojas.dev/#projects"><img src="https://img.shields.io/badge/Ver_capturas-ffffff?style=flat-square" alt="Ver capturas" /></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://lexpa.app"><img src="assets/projects/lexpa.png" alt="Lexpa" width="100%" /></a>
+<h4>Lexpa</h4>
+<p>App móvil para practicar comprensión lectora en inglés.</p>
+<p><sub>React Native · NestJS · PostgreSQL</sub></p>
+<p><a href="https://lexpa.app"><img src="https://img.shields.io/badge/Ir_al_sitio-ffffff?style=flat-square" alt="Ir al sitio" /></a> <a href="https://camilo-rojas.dev/#projects"><img src="https://img.shields.io/badge/Ver_capturas-1c1c1e?style=flat-square" alt="Ver capturas" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://camilo-rojas.dev/#projects"><img src="assets/projects/sobracero.png" alt="SobraCero" width="100%" /></a>
+<h4>SobraCero</h4>
+<p>Conecta comercios con excedentes de comida y organizaciones sociales.</p>
+<p><sub>Spring Boot · Vue.js · PostgreSQL · Docker</sub></p>
+<p><a href="https://camilo-rojas.dev/#projects"><img src="https://img.shields.io/badge/Ver_capturas-ffffff?style=flat-square" alt="Ver capturas" /></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/C-RB/Vida-Activa"><img src="assets/projects/vida-activa.png" alt="Vida Activa" width="100%" /></a>
+<h4>Vida Activa</h4>
+<p>Telerrehabilitación: rutinas guiadas con la cámara y seguimiento de pacientes. En desarrollo.</p>
+<p><sub>React Native · FastAPI · MediaPipe</sub></p>
+<p><a href="https://github.com/C-RB/Vida-Activa"><img src="https://img.shields.io/badge/Ver_código-ffffff?style=flat-square" alt="Ver código" /></a> <a href="https://camilo-rojas.dev/#projects"><img src="https://img.shields.io/badge/Ver_capturas-1c1c1e?style=flat-square" alt="Ver capturas" /></a></p>
+</td>
+</tr>
+</table>
+
+**También:** [DermaClínica](https://github.com/C-RB/dermaclinica-web), rediseño web de una clínica dermatológica de Temuco · Next.js y Tailwind CSS
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/C-RB?label=Seguidores&style=for-the-badge&logo=github&color=4F46E5" />
-<img src="https://img.shields.io/github/stars/C-RB?affiliations=OWNER&label=Estrellas&style=for-the-badge&logo=github&color=22d3ee&labelColor=0d1117" />
-
-📫 **¿Hablamos?** Escríbeme desde [camilo-rojas.dev](https://camilo-rojas.dev)
+Más proyectos en **[camilo-rojas.dev](https://camilo-rojas.dev)** · Abierto a oportunidades freelance y tiempo completo
 
 </div>
