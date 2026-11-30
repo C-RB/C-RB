@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d1d1d6"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.2" stop-color="#d1d1d6"/>
+      <stop offset="1" stop-color="#5a5a60"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue">
+      <stop offset="0" stop-color="#3178C6" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#3178C6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purple">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="green">
+      <stop offset="0" stop-color="#5FA04E" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#5FA04E" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="900" height="360" rx="18"/></clipPath>
+    <style>
+      text { font-family: Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="360" fill="#000000"/>
+    <ellipse cx="690" cy="150" rx="330" ry="250" fill="url(#glow)"/>
+    <ellipse cx="830" cy="110" rx="260" ry="210" fill="url(#blue)"/>
+    <ellipse cx="640" cy="320" rx="240" ry="170" fill="url(#purple)"/>
+    <ellipse cx="880" cy="310" rx="200" ry="160" fill="url(#green)"/>
+
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.09">
+      <circle cx="755" cy="160" r="62"/>
+      <circle cx="755" cy="160" r="112"/>
+      <circle cx="755" cy="160" r="166"/>
+    </g>
+    <circle cx="755" cy="48" r="6" fill="#3178C6"/>
+    <circle cx="658" cy="216" r="6" fill="#5FA04E"/>
+    <circle cx="809" cy="190" r="6" fill="#8B5CF6"/>
+    <circle cx="755" cy="160" r="36" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="755" y="168" text-anchor="middle" font-size="22" font-weight="600" fill="#d1d1d6">CR</text>
+  </g>
+  <circle cx="56" cy="40" r="4" fill="#30d158"/>
+  <text x="68" y="44" font-size="12" letter-spacing="1.5" fill="#8e8e93">DISPONIBLE</text>
+  <rect x="0.5" y="0.5" width="899" height="359" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g font-size="76" font-weight="600" letter-spacing="-3">
+    <text x="48" y="112" fill="url(#top)">Camilo</text>
+    <text x="48" y="188" fill="url(#bottom)">Rojas Baeza</text>
+  </g>
+  <text x="52" y="236" font-size="21" font-weight="500" fill="#ffffff">Software Developer <tspan fill="#8e8e93" font-weight="400">· Full Stack y Arquitectura</tspan></text>
+  <g font-size="16" fill="#c7c7cc">
+    <text x="52" y="274">Convierto requerimientos de negocio en software que ordena y simplifica.</text>
+    <text x="52" y="298">Productos web y móviles, del requerimiento a producción.</text>
+  </g>
+  <text x="52" y="332" font-size="13" fill="#8e8e93">Ingeniería Informática, 5.º año · UFRO · Temuco, Chile</text>
+</svg>
