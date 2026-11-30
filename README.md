@@ -1,9 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Camilo Rojas Baeza — Software Developer, Full Stack y Arquitectura" width="100%" />
+## Camilo Rojas Baeza
 
-Ingeniería Informática (5.º año) en la Universidad de La Frontera · Temuco, Chile<br />
-Llevo productos desde el requerimiento hasta producción.
+**Software Developer · Full Stack y Arquitectura**
+
+Convierto requerimientos de negocio en software que ordena y simplifica.<br />
+Construyo productos web y móviles de principio a fin: del requerimiento a producción.
+
+Estudiante de 5.º año de Ingeniería Informática (UFRO) · Temuco, Chile
 
 <a href="https://camilo-rojas.dev"><img src="https://img.shields.io/badge/Portafolio-ffffff?style=for-the-badge" alt="Portafolio" /></a>
 <a href="https://www.linkedin.com/in/camilo-rojas-baeza-0810ba374/"><img src="https://img.shields.io/badge/LinkedIn-1c1c1e?style=for-the-badge" alt="LinkedIn" /></a>
